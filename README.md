@@ -143,4 +143,5 @@ python train.py \
 This project benefits from several open-source projects, including the work from Zero-DCE/DCE++. We thank the original authors for their contributions to the community.
 
 # License
-This work is licensed under a Creative Commons Attribution-NonCommercial 4.0 International License. Any commercial use of this project requires prior formal permission.
+
+Original work in this repository is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). Third-party code, data, and other materials remain subject to their respective licenses.
